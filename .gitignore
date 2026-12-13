@@ -1,0 +1,15 @@
+.git/
+node_modules/
+*.pdf
+*.pfile
+*.ppdf
+*.p12
+*.pfx
+*.pem
+*.key
+*.log
+*.env
+.env.*
+test-data/
+private/
+*.local.*

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PDF Smart Router</title>
+  <link rel="stylesheet" href="handler.css">
+</head>
+<body>
+  <main>
+    <h1>PDF Smart Router</h1>
+    <p id="status" role="status">正在讀取 PDF；不會自動下載或開啟檔案。</p>
+    <div id="actions" hidden>
+      <button id="save" type="button">手動下載疑似受保護 PDF</button>
+      <button id="view" type="button">改用 Chrome 開啟</button>
+    </div>
+  </main>
+  <script src="detector.js"></script>
+  <script src="handler.js"></script>
+</body>
+</html>

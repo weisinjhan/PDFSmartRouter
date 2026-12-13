@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "PDF Smart Router PoC",
+  "version": "0.1.0",
+  "description": "Privacy-first experimental PDF/MIP routing; never opens files automatically.",
+  "minimum_chrome_version": "151",
+  "mime_types_handler": {
+    "application/pdf": {
+      "handler_url": "handler.html",
+      "can_embed": true
+    }
+  }
+}
