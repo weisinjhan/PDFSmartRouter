@@ -8,6 +8,8 @@ Chrome 151+ MIME Handler 攔截進入 PDF Viewer 的 PDF；普通或未知檔案
 
 ## 測試
 
+**從 GitHub 下載離線 JSON、還原並逐項測試的完整 SOP：`docs/STEP-BY-STEP-TESTING.md`。**
+
 在 `C:\Code\PDFSmartRouter` 執行 `node --test tests/*.test.js`。用 Chrome 151+ 於
 `chrome://extensions` 載入 `extension` 資料夾並使用非機密 PDF 手動測試。
 不得將真實 PDF、內部網址、憑證、帳號或測試日誌提交至 Git。

@@ -9,6 +9,6 @@
 | Windows 預設程式自動開啟 | NOT IMPLEMENTED |
 | Native Host | NOT IMPLEMENTED，依方案 B 評估後再做 |
 | Node 偵測器單元測試 | PASS：3 項（2026-12-14） |
-| PowerShell JSON 封裝／還原（初版） | PASS：20 個檔案 SHA-256 相同（2026-12-14）；後續新增檔案須重跑 |
+| PowerShell JSON 封裝／還原 | PASS：23 個封裝檔案 SHA-256 相同；已測損壞雜湊拒絕（2026-12-14）。 |
 
 因此此專案不得宣稱完成正式需求驗收或發布生產版。
